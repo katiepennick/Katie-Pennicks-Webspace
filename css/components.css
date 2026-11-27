@@ -84,10 +84,6 @@
   border-style: solid;
 }
 
-.column-left .img-swap--small {
-  margin-right: 1rem;
-}
-
 /* Responsive: stack on smaller screens */
 @media (max-width: 1024px) {
   .column-layout {
@@ -101,17 +97,6 @@
   .column + .column {
     margin-top: 16px;
   }
-}
-
-/* About intro layout */
-.about-intro {
-  display: flex;
-  align-items: flex-start;
-  gap: 1rem;
-}
-
-.about-text {
-  flex: 1;
 }
 
 /* ======================
@@ -137,11 +122,6 @@
   width: 100%;
   height: auto;
   display: block;
-}
-
-.img-swap--small {
-  flex: 0 0 auto;
-  width: clamp(60px, 10vw, 140px);
 }
 
 /* hover image */
@@ -195,10 +175,6 @@
 .img-swap:hover span,
 .img-swap:focus-visible span {
   opacity: 1;
-}
-
-.img-swap--small span {
-  font-size: 1.2rem;
 }
 
 /* ======================
@@ -487,4 +463,45 @@
 .link-box a:focus-visible {
   outline: 2px solid #000;
   outline-offset: 3px;
+}
+
+/* ======================
+   Flag button
+   (uses the same purple banner as the site header)
+   ====================== */
+
+.flag-button {
+  display: inline-block;
+  padding: 0.2em 0.4em;
+  text-decoration: none;
+  font-family: "NotJamBlkltr13", system-ui;
+  font-size: 1.1rem;
+  line-height: 1.2;
+  color: #f6ded6;
+  text-align: center;
+
+  border-style: solid;
+  border-width: 0.6em 1.9em; /* keeps the banner's proportions */
+  border-image: url("/images/border-banner.png");
+  border-image-slice: 103 333 103 333 fill;
+  border-image-repeat: stretch;
+
+  transition: transform 200ms ease;
+}
+
+.flag-button:hover,
+.flag-button:focus-visible {
+  color: var(--theme-accent1);
+  transform: scale(1.08);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flag-button {
+    transition: none;
+  }
+}
+
+.flag-button:focus-visible {
+  outline: 3px solid var(--theme-accent1);
+  outline-offset: 4px;
 }

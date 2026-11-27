@@ -85,27 +85,27 @@ body {
 }
 
 /* text links */
-main a:not(.img-swap):not(.object-swap):not(.object-move) {
+main a:not(.img-swap):not(.object-swap):not(.object-move):not(.flag-button) {
   text-decoration: none;
   font-weight: bold;
 }
 
-main a:not(.img-swap):not(.object-swap):not(.object-move):link {
+main a:not(.img-swap):not(.object-swap):not(.object-move):not(.flag-button):link {
   color: #000000;
   background-color: var(--theme-accent1);
 }
 
-main a:not(.img-swap):not(.object-swap):not(.object-move):visited {
+main a:not(.img-swap):not(.object-swap):not(.object-move):not(.flag-button):visited {
   color: #000000;
 }
 
-main a:not(.img-swap):not(.object-swap):not(.object-move):hover,
-main a:not(.img-swap):not(.object-swap):not(.object-move):focus-visible {
+main a:not(.img-swap):not(.object-swap):not(.object-move):not(.flag-button):hover,
+main a:not(.img-swap):not(.object-swap):not(.object-move):not(.flag-button):focus-visible {
   color: #000;
   background-color: var(--theme-accent2);
 }
 
-main a:not(.img-swap):not(.object-swap):not(.object-move):active {
+main a:not(.img-swap):not(.object-swap):not(.object-move):not(.flag-button):active {
   color: #000000;
   background-color: var(--theme-accent3);
 }
@@ -204,7 +204,7 @@ pre code {
 
   box-sizing: border-box;
   background-color: transparent;
-  --title-size: clamp(1.3rem, 10cqi, 6rem);
+  --title-size: clamp(1rem, 8.5cqi, 6rem);
 }
 
 /* Make brand (text+icons) clickable and centered */
@@ -218,7 +218,7 @@ pre code {
   font-size: var(--title-size);
   max-width: 100%;
   min-width: 0; /* important in flex layouts */
-  flex-wrap: wrap; /* optional: prevents escape at tiny sizes */
+  flex-wrap: nowrap; /* keep Noodle, title and Felt on one line */
 }
 
 .site-title {
@@ -228,6 +228,7 @@ pre code {
   font-style: normal;
   text-align: center;
   line-height: 1; /* match icon height tightly */
+  white-space: nowrap; /* don't split "Katie" and "Pennick" */
 }
 
 .site-title a {
@@ -237,11 +238,19 @@ pre code {
 }
 
 .brand-icon {
-  height: 1em; /* exactly matches text height */
+  height: 1.8em; /* much taller than the title text */
   width: auto;
   display: block;
   transform-origin: center;
   transition: transform 200ms ease;
+}
+
+/* Pull Noodle and Felt in towards the title */
+.brand-icon.left {
+  margin-right: -0.25em;
+}
+.brand-icon.right {
+  margin-left: -0.25em;
 }
 
 /* Hover/focus rules for header */
