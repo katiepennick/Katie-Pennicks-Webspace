@@ -1,0 +1,160 @@
+# Press and media appearances
+# ---------------------------
+# To add a new one, copy a block and fill it in. Order doesn't matter -
+# the page sorts everything newest first and groups it by year.
+#
+#   date:   "YYYY-MM-DD", or "YYYY-MM" if you only know the month,
+#           or just "YYYY" if you only know the year
+#   text:   what it was (keep it in "double quotes")
+#   link:   the url where people can watch/listen
+#   format: watch or listen (this becomes the link text)
+
+- date: "2023-09-13"
+  text: "Invited to give evidence on ticket office closures to Parliament’s Transport Select Committee’s inquiry into accessible transport."
+  link: "https://x.com/TransportForAll/status/1702318127986495783"
+  format: watch
+
+- date: "2023-08-31"
+  text: "Interviewed on BBC Radio 4’s The World Tonight on ticket office closures."
+  link: "https://x.com/TransportForAll/status/1697200848449720373"
+  format: listen
+
+- date: "2023-08-31"
+  text: "Filmed piece for BBC Breakfast on ticket office closures."
+  link: "https://x.com/TransportForAll/status/1697219752358256961"
+  format: watch
+
+- date: "2023-07-07"
+  text: "Interviewed live in studio on Channel 4 News about ticket office closures."
+  link: "https://x.com/TransportForAll/status/1677234834811367425"
+  format: watch
+
+- date: "2023-07-07"
+  text: "Filmed piece for ITV News about ticket office closures."
+  link: "https://x.com/TransportForAll/status/1678414005692448774"
+  format: watch
+
+- date: "2022-08-30"
+  text: "Interviewed live on BBC News about accessible transport in London."
+  link: "https://x.com/KatiePennick/status/1564724919925080067"
+  format: watch
+
+- date: "2022-05-24"
+  text: "Gave evidence to London Assembly’s Transport Committee meeting on impact of bus cuts on disabled people."
+  link: "https://www.youtube.com/watch?v=U6ymMVe7K8E"
+  format: watch
+
+- date: "2022-02-16"
+  text: "Filmed piece for ITV News on impact of funding deal on accessible transport in London."
+  link: "https://x.com/TransportForAll/status/1494019665336676361"
+  format: watch
+
+- date: "2021-10-05"
+  text: "Interview, ‘Design for All’, Equal Too podcast."
+  link: "https://open.spotify.com/episode/3qkDDGgOn5TeSND82e6A5t"
+  format: listen
+
+- date: "2021-10-05"
+  text: "Panellist, ‘Best Practice in Equality Impact Assessment’, Transport Planning Society (online)."
+  link: "https://www.youtube.com/watch?v=SaDl88TUbo0&t=3s"
+  format: watch
+
+- date: "2021-09-21"
+  text: "Film, ‘Don’t Cut The Bus’ campaign video, London TravelWatch."
+  link: "https://www.youtube.com/watch?v=ZwZ31ulJmp8"
+  format: watch
+
+- date: "2021-08-30"
+  text: "Guest, ‘The Unsociable Kitchen’, Kitchens podcast."
+  link: "https://www.leckerpodcast.com/episodes/theunsociablekitchen"
+  format: listen
+
+- date: "2021-08-29"
+  text: "Presented BBC Radio 4 Appeal for Attitude is Everything."
+  link: "https://www.bbc.co.uk/sounds/play/m000z5m5"
+  format: listen
+
+- date: "2021-06-30"
+  text: "Talk, ‘Cut The Clutter’, Living Streets (online)."
+  link: "https://www.youtube.com/watch?v=vATFjKR52ck"
+  format: watch
+
+- date: "2021-05-07"
+  text: "Interview, ‘I couldn’t get my wheelchair through Soho on Friday night’, BBC 5Live."
+  link: "https://www.bbc.co.uk/programmes/p09gyd92"
+  format: listen
+
+- date: "2021-05-05"
+  text: "Interviewed by Adam Fleming on street clutter, BBC Newscast podcast."
+  link: "https://x.com/KatiePennick/status/1390256021982130183"
+  format: listen
+
+- date: "2021-05-05"
+  text: "Interviewed by Sarah Montague on pavement dining accessibility issues in Soho, BBC Radio 4 The World At One."
+  link: "https://x.com/KatiePennick/status/1389952018056351747"
+  format: listen
+
+- date: "2021-04-21"
+  text: "Filmed piece for BBC News, ‘Every London mayor has broken their promise on accessible transport’, BBC London."
+  link: "https://www.youtube.com/watch?v=zOOdVhtpk5c"
+  format: watch
+
+- date: "2021-04-03"
+  text: "Interviewed by Adam Tranter and Laura Laker, ‘Access for All’, Streets Ahead podcast."
+  link: "https://shows.acast.com/streets-ahead/episodes/access-for-all"
+  format: listen
+
+- date: "2020-05"
+  text: "Interviewed on Channel 4 News during COVID about the Government shielding advice."
+  link: "https://youtu.be/UWxOl8v9fZA"
+  format: watch
+
+- date: "2020-05"
+  text: "Interviewed on BBC 5Live about Government U-turn on shielding advice."
+  link: "https://soundcloud.com/katiepennick/reaction-to-shielding-policy-u-turn-katie-pennick-on-bbc-5live"
+  format: listen
+
+- date: "2020-02-21"
+  text: "Interviewed live in studio for BBC News London about experience of being refused access to trains."
+  link: "https://youtu.be/5c34w8eK2K8"
+  format: watch
+
+- date: "2020-02-20"
+  text: "Interviewed on BBC Radio 2 by Amol Rajan about experience with inaccessible trains."
+  link: "https://soundcloud.com/katiepennick/katie-pennick-on-jeremy-vine"
+  format: listen
+
+- date: "2020-01"
+  text: "Interviewed on ITV News about experiences of being stranded on trains as a wheelchair user."
+  link: "https://youtu.be/ixl2wT0mp5A"
+  format: watch
+
+- date: "2020-06-04"
+  text: "Produced and presented ‘Disabled Women in Lockdown’, BBC Radio 4 Woman’s Hour."
+  link: "https://www.bbc.co.uk/programmes/m000jn90"
+  format: listen
+
+- date: "2020-01"
+  text: "Produced and presented ‘Are We There Yet?’ podcast, Transport for All."
+  link: "https://www.transportforall.org.uk/news/?_categories=podcast"
+  format: listen
+
+- date: "2019-05-07"
+  text: "Interviewed live in studio on ITV News about being refused access to London buses."
+  link: "https://youtu.be/HDEyD4k5B5g"
+  format: watch
+
+- date: "2019-05"
+  text: "Interviewed on BBC Radio London about being denied access to buses."
+  link: "https://soundcloud.com/katiepennick/bbc-radio-london-may-2019-mixdown"
+  format: listen
+
+- date: "2019-12-03"
+  text: "Produced episode ‘Disabled women challenging stereotypes’, BBC World Service The Conversation."
+  link: "https://www.bbc.co.uk/programmes/w3cswp2g"
+  format: listen
+
+- date: "2018-12-13"
+  text: "Produced and presented ‘The first person to do a backflip in a wheelchair’, BBC World Service Outlook."
+  link: "https://www.bbc.co.uk/programmes/p06vh4lp"
+  format: listen

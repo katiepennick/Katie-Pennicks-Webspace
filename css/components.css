@@ -505,3 +505,39 @@
   outline: 3px solid var(--theme-accent1);
   outline-offset: 4px;
 }
+
+/* ======================
+   Press and media page
+   (content comes from _data/press.yaml)
+   ====================== */
+
+.press-year h2 {
+  margin-bottom: 0.25em;
+}
+
+.press-list {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 0;
+}
+
+.press-item {
+  padding: 0.5em 0;
+  border-bottom: 1px dashed var(--theme-light);
+}
+
+.press-item:last-child {
+  border-bottom: none;
+}
+
+.press-date {
+  display: inline-block;
+  min-width: 4.5em;
+  font-weight: bold;
+}
+
+.press-link {
+  margin-left: 0.4em;
+  padding: 0 0.3em;
+  white-space: nowrap;
+}

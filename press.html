@@ -2,9 +2,27 @@
 layout: layout.njk
 title: Press and media
 tags: [desk]
+templateEngineOverride: njk
 ---
+
+{# The list itself lives in _data/press.yaml - edit that file to add new appearances #}
 
 <h1>Press and media</h1>
 <p>Some of my campaigning work has been in the press. Here is a collection of newspaper clippings, videos and
     broadcasts.</p>
-    <img src="/images/banner-underconstruction.gif" alt="under construction" class="center">
+
+{% for group in press | pressByYear %}
+<section class="press-year" aria-labelledby="press-{{ group.year }}">
+    <h2 id="press-{{ group.year }}">{{ group.year }}</h2>
+    <ul class="press-list">
+        {% for item in group.items %}
+        <li class="press-item">
+            {% set when = item.date | pressDate %}
+            {% if when %}<span class="press-date">{{ when }}</span>{% endif %}
+            <span class="press-text">{{ item.text }}</span>
+            <a class="press-link" href="{{ item.link }}" aria-label="{{ item.format | capitalize }}: {{ item.text }}">{{ item.format or "link" }}</a>
+        </li>
+        {% endfor %}
+    </ul>
+</section>
+{% endfor %}
