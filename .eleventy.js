@@ -4,6 +4,11 @@ const yaml = require("js-yaml");
 module.exports = function (eleventyConfig) {
   console.log("Eleventy config loaded ✅");
 
+  // A number that changes on every build. Added to stylesheet links
+  // (/css/base.css?v=...) so browsers fetch fresh CSS after each deploy
+  // instead of using an old cached copy.
+  eleventyConfig.addGlobalData("buildVersion", Date.now().toString());
+
   // Let files in _data/ be written in YAML (e.g. _data/press.yaml)
   eleventyConfig.addDataExtension("yaml", (contents) => yaml.load(contents));
 

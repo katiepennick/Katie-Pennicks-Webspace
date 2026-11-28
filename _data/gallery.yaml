@@ -1,0 +1,115 @@
+# Gallery (trunk/gallery page)
+# ----------------------------
+# The wall has three columns. Each picture says which column it goes in,
+# and pictures stack top-to-bottom in the order they're listed here.
+# (On phones the columns stack one after another: 1, then 2, then 3.)
+#
+#   image:   path to the image, starting /images/...
+#   alt:     short description of the artwork for screen readers
+#   title:   shown on hover, e.g. "Beholder"
+#   medium:  shown under the title on hover, e.g. "embroidery"
+#   column:  1, 2 or 3
+#   frame:   optional - gold, mahogany, bronze or walnut. Leave it out and
+#            the frames take turns automatically so neighbours differ.
+#
+# To move a picture: move its whole block (all its lines) and/or
+# change its column number. Try to keep the columns roughly even in
+# height - tall pictures count for more!
+#
+# Tip: keep images under ~1MB. Big phone photos/scans can be shrunk first.
+
+# ---------- Column 1 ----------
+
+- image: "/images/gallery/embroidery-beholder.jpg"
+  title: "Beholder"
+  medium: "embroidery"
+  alt: "Embroidery on red fabric of a beholder: a fanged monster with one big eye and purple eyestalks."
+  column: 1
+
+- image: "/images/gallery/pen-archway.jpg"
+  title: "View over Archway"
+  medium: "pen and marker"
+  alt: "Pen and marker drawing looking down over Archway from a hotel window: a winding road, a red bus, trees, The Lion pub and the London skyline beyond."
+  column: 1
+
+- image: "/images/gallery/pencil-lifedrawing1.jpg"
+  title: "Life drawing"
+  medium: "pencil"
+  alt: "Pencil life drawing of a model lying back across a table, feet resting on a chair."
+  column: 1
+
+- image: "/images/gallery/charcoal-spine.jpg"
+  title: "Spine"
+  medium: "charcoal"
+  alt: "Charcoal drawing of a seated nude figure from behind, hair in a bun, looking over their shoulder."
+  column: 1
+
+- image: "/images/gallery/pen-plants.jpg"
+  title: "Houseplants"
+  medium: "pen"
+  alt: "Pen drawing of a row of labelled houseplants: monstera, tradescantia, cycad palm, string of hearts, lipstick plant and calathea."
+  column: 1
+
+# ---------- Column 2 ----------
+
+- image: "/images/gallery/watercolour-pub.jpg"
+  title: "The pub"
+  medium: "watercolour"
+  alt: "Watercolour and ink painting of a pub corner with a pool table, green walls, purple curtains and flags in the windows."
+  column: 2
+
+- image: "/images/gallery/pencil-lifedrawing2.jpg"
+  title: "Life drawing"
+  medium: "pencil"
+  alt: "25-minute pencil life drawing of a tattooed male model sitting with one foot up on a stool."
+  column: 2
+
+- image: "/images/gallery/pen-dreams.jpg"
+  title: "Dreams"
+  medium: "pen and marker"
+  alt: "Colourful surreal ink and marker drawing: a tree with a face, giant mushrooms, eyeballs on stalks and a little brick cottage."
+  column: 2
+
+- image: "/images/gallery/acryliconwall-lion.jpg"
+  title: "Lion"
+  medium: "acrylic on wall"
+  alt: "Black swirling line painting of a lion's head on a wall, its mane made of curling flourishes."
+  column: 2
+
+- image: "/images/gallery/pen-spine.jpg"
+  title: "Spines"
+  medium: "pen"
+  alt: "Pen sketches on lined paper of four figures from behind, their spines drawn as stitched seams."
+  column: 2
+
+# ---------- Column 3 ----------
+
+- image: "/images/gallery/sketch-buildingdemolish.jpg"
+  title: "Demolition"
+  medium: "ink sketch"
+  alt: "Ink sketch on tan paper of a half-demolished brick building, with exposed floors and cables hanging down."
+  column: 3
+
+- image: "/images/gallery/pencil-lifedrawing3.jpg"
+  title: "Life drawing"
+  medium: "pencil"
+  alt: "Light pencil life drawing of a standing nude woman with one arm raised over her head."
+  column: 3
+
+- image: "/images/gallery/sketch-friend.jpg"
+  title: "Friend"
+  medium: "pencil sketch"
+  alt: "Pencil portrait on crumpled paper of a friend with curly hair and eyes closed, drawing outdoors."
+  column: 3
+
+- image: "/images/gallery/acrylic-spine.jpg"
+  title: "Spine"
+  medium: "acrylic"
+  alt: "Black and grey acrylic painting of a nude figure from behind, pinned to a wall."
+  column: 3
+
+- image: "/images/gallery/pen-pigeon.jpg"
+  title: "Rock pigeon"
+  medium: "pen and marker"
+  alt: "Marker drawing of a rock pigeon with an iridescent purple and green neck."
+  column: 3
