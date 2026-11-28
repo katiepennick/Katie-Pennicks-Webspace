@@ -138,6 +138,28 @@ module.exports = function (eleventyConfig) {
     return `${pixelSvg(icon.art)}<span class="${labelClass}">${icon.label}</span>`;
   });
 
+  // Other pixel icons for use anywhere: {% pixelIcon "yarn" %}
+  // Same 13x10 grid as the noticeboard icons.
+  const PIXEL_ICONS = {
+    yarn: [
+      "...####......",
+      ".##....##....",
+      ".#.#..#.#....",
+      "#.#..#..##...",
+      "##..#..#.#...",
+      "#..#..#.##...",
+      "#.#..#.#.#...",
+      ".#..#.#.#....",
+      ".##..#.###...",
+      "...####...###",
+    ],
+  };
+
+  eleventyConfig.addShortcode("pixelIcon", (name) => {
+    const art = PIXEL_ICONS[name] || (NOTICE_ICONS[name] && NOTICE_ICONS[name].art);
+    return art ? pixelSvg(art) : "";
+  });
+
   // Split a block of text into paragraphs (on blank lines)
   eleventyConfig.addFilter("paragraphs", (text) =>
     String(text || "")

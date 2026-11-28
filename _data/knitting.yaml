@@ -1,0 +1,34 @@
+# Knitting projects (trunk/knitting page)
+# ---------------------------------------
+# Projects appear in this order: the first three fill the top row,
+# the rest go underneath.
+#
+#   title:  project name (keep it in "double quotes")
+#   image:  path to the image, starting /images/...
+#   alt:    short description of the image for screen readers
+#   text:   the description that appears over the image on hover/tap
+
+- title: "Parakeet Vest"
+  image: "/images/knitting/knitting-parrotvest.png"
+  alt: "A colour-block knitted vest with a green parakeet on a lilac panel across the chest, laid flat and being worn."
+  text: "Self-drafted to use up my stash. Knitted on a bench in the park and inspired by the parakeets there."
+
+- title: "Pelica Vest"
+  image: "/images/knitting/knitting-pelicavest.png"
+  alt: "A cropped rust-red knitted waistcoat with three buttons, laid flat and being worn."
+  text: "Pattern by Rosa Pomar. Yarn is Soft Donegal (Studio Donegal) in red (5530). Cropped significantly as I'm a short girly!"
+
+- title: "California Cardigan"
+  image: "/images/knitting/knitting-californiacardi.png"
+  alt: "A cropped cardigan in blues, greys and soft stripes, laid flat and being worn."
+  text: "Self-drafted (i.e. knit until it fit). Knit seamless on circular needles, top down. Named so because I started the project while living in California 10 years ago, and only just finished it."
+
+- title: "Van Gogh's Chair"
+  image: "/images/knitting/knitting-vangough.png"
+  alt: "An unfinished knitted vest showing Van Gogh's chair in colourwork, with balls of yarn and the pixel chart it was knitted from."
+  text: "My current WIP, trying to recreate my favourite painting in yarn. Used Stitch Fiddle to make a pattern, knitted the base in intarsia and going over in duplicate stitch for details. All yarn is Malabrigo Rios."
+
+- title: "Odds and ends"
+  image: "/images/knitting/knitting-assorted.png"
+  alt: "A brown knitted waistcoat with orange details, two skeins of red and purple yarn, and two knitted white rats."
+  text: "Another self-drafted vest, two skeins of yarn that I spun and dyed myself, and two rats knitted for my friend's baby (he loves them)."

@@ -2,8 +2,28 @@
 layout: layout.njk
 title: knitting
 tags: [trunk]
+templateEngineOverride: njk
 ---
 
+{# The projects live in _data/knitting.yaml - edit that file to change them #}
 
-<h1>knitting</h1>
-<img src="/images/banner-underconstruction.gif" alt="under construction" class="center">
+<div class="title-with-button">
+  <h1>knitting</h1>
+  <a class="pixel-button" href="https://www.ravelry.com/people/katiepennick">{% pixelIcon "yarn" %}Find me on Ravelry</a>
+</div>
+<p class="knit-hint">Hover over (or tap) a project to read about it.</p>
+
+<ul class="knit-grid">
+  {% for project in knitting %}
+  <li class="knit-item">
+    {# tabindex lets keyboard and touchscreen users reveal the description #}
+    <figure class="knit-card" tabindex="0">
+      <img src="{{ project.image }}" alt="{{ project.alt }}" loading="lazy">
+      <figcaption class="knit-caption">
+        <span class="knit-title">{{ project.title }}</span>
+        <span class="knit-text">{{ project.text }}</span>
+      </figcaption>
+    </figure>
+  </li>
+  {% endfor %}
+</ul>
