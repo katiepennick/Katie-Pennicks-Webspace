@@ -1,0 +1,74 @@
+# Work and projects
+# -----------------
+# Each project is one block. Copy a block to add a new one.
+#
+#   status:      current or past (decides which section it appears in)
+#   title:       project name (keep it in "double quotes")
+#   years:       e.g. "2025-2030"
+#   image:       path to the image, starting /images/...
+#   alt:         short description of the image for screen readers
+#   link:        url (leave as "" if there isn't one yet)
+#   link_text:   what the button says, e.g. "Read the report"
+#   description: the blurb. Keep the "|" and indent every line by 4 spaces.
+#                Leave a blank line between paragraphs. Only the first
+#                paragraph shows straight away - the rest go under "Read more".
+#
+# Projects appear in the order they're listed here.
+
+- status: current
+  title: "Cripping car-free cities: active travel and the everyday pedestrian mobilities of disabled people"
+  years: "2025-2030"
+  image: "/images/work-projects/dropped-kerb-web.jpg"
+  alt: "A wheelchair user at a raised kerb on a Soho street corner, with traffic cones and barriers blocking the way ahead."
+  link: ""
+  link_text: ""
+  description: |
+    This study takes disabled people's everyday mobility practices as a creative starting point for imagining urban space otherwise. Rather than asking how transport systems can better accommodate disabled people, it asks what these practices reveal about the urban mobility regime itself. Its first aim is to develop an understanding of Crip Mobile Knowledges across three under-theorised dimensions: the temporal (Crip Time: the rhythms, speeds, and planning practices produced by non-normative bodies navigating normatively designed space); the material-technological (the assemblages through which disabled people and their mobility aids, devices, and companions co-produce movement); and the epistemic (the access-knowledge and everyday 'microactivist affordances' through which disabled people contest and adapt their environments). The second is to generate critiques of the urban mobility system and, from them, Crip Mobile Imaginaries: new understandings of urban mobility. It asks what alternative mobility practices disabled pedestrians enact, how these disrupt the dominant mobility regime, and what just and accessible urban mobilities emerge from centring disabled people's perspectives and experiences.
+
+    Together, these aims offer a different entry point into active travel debates. Rather than accepting a flawed regime and asking how to reduce car use without disadvantaging disabled people, this research uses Crip knowledges and imaginaries to think beyond the existing regime towards counter-regimes grounded in slowness, care, and interdependence.
+
+    Adopting a flexible, collaborative and experimental approach, and combining creative methods including participatory mapping, video-ethnography, and go-along interviews, this research will capture and analyse the ways that disabled people move through urban space, seeking to use these as a creative epistemological starting point to imagine urban space otherwise.
+
+- status: past
+  title: "Cripping the Flaneur: Urban Walking for Those Who Can’t"
+  years: "2024-2025"
+  image: "/images/work-projects/map-kingsx.png"
+  alt: "Hand-drawn map of King's Cross St Pancras Underground station, comparing the direct 'desire line' with the long 'accessible' route, and marking steps, escalators and other barriers."
+  link: ""
+  link_text: "Read the paper"
+  description: |
+    What counts as walking, and does it have to involve the feet? This work takes disabled people’s everyday mobility as a creative starting point for reimagining urban space, arguing for an expansive definition of walking that includes wheeling, resting, pausing, crawling and skipping.
+
+    Drawing on a week-long autoethnography of my own journeys through London, I document my movement using a wheelchair-mounted GoPro, photographs, creative ‘mappings’ and a written log. Set against the detached, unencumbered figure of the flâneur, a different figure emerges: the Crip Flaneur. Using “crip” in its theoretical sense, I draw on disability theory, queer theory and feminist standpoint theory to argue that starting from disabled ways of moving has epistemological potential. The Crip Flaneur is entangled with space through surface texture, obstruction, restricted viewpoints and being made a spectacle. These experiences generate alternative readings of the city as discontinuous, displacing and disorienting, challenging the Euclidean, efficiency-driven logics that shape urban planning.
+
+- status: past
+  title: "Are we there yet? Barriers to transport for disabled people"
+  years: "2023"
+  image: "/images/work-projects/NATS.png"
+  alt: "Report cover: a person in red glasses stands in front of a station departures board under the words 'Are we there yet?'"
+  link: "https://www.transportforall.org.uk/blog/2023/12/05/are-we-there-yet-barriers-to-transport-for-disabled-people-in-2023/"
+  link_text: "Read the report"
+  description: |
+    Those campaigning for transport justice often encounter the question ‘where is the evidence’? This report – presenting findings of research carried out by Transport for All’s campaigning and policy team led by Katie Pennick – seeks to fill that gap in the literature by putting the spotlight on the disabled community’s experiences and voices, and documenting the barriers we face everyday.
+
+- status: past
+  title: "Pave The Way: Low Traffic Neighbourhoods and the future of accessible Active Travel"
+  years: "2021"
+  image: "/images/work-projects/pave-the-way-cover.png"
+  alt: "Illustration of a powerchair user and a blind man with a cane passing between planters signed 'Low Traffic Neighbourhood ahead'."
+  link: "https://www.transportforall.org.uk/blog/2021/01/21/pave-the-way/"
+  link_text: "Read the report"
+  description: |
+    During the 2020 COVID lockdown, local councils took advantage of the dramatically depleted traffic volumes to make changes to streetspace: widening pavements, installing cycle lanes, and introducing Low Traffic Neighbourhoods (LTNs). By October 2020, there were approximately 30km2 of new LTNs across 21 boroughs in London. Having skipped the usual public consultation via Experimental Traffic Orders, LTNs sparked a passionate response from both critics and supporters.
+
+    Petitions and counter-petitions were circulated, protesters took to social media, and some pieces of infrastructure were vandalised. In this frenzied and public debate, disabled people and our needs were deployed by those on both sides of the argument, yet actual research with disabled people was conspicuously missing. In response, Transport for All’s campaigns team led by Katie Pennick conducted in-depth interviews with 84 disabled people over the course of 6 months in 2020. Participants shared their concerns not only with the Low Traffic Neighbourhoods, but with the context that the LTNs sit within: difficult personal circumstances in the time of a global pandemic, wide societal and structural barriers to Active Travel, negative attitudes and stigmatisation of disability, and an increasingly hostile and inaccessible transport system.
+
+- status: past
+  title: "Podcast: How We Got Here"
+  years: "2020"
+  image: "/images/work-projects/podcast-tanni.png"
+  alt: "Two wheelchair users in conversation; one, wearing headphones, holds a microphone towards the other."
+  link: "https://www.transportforall.org.uk/news/?_categories=podcast"
+  link_text: "Listen to the podcast"
+  description: |
+    Forging policy in Parliament, embodying London’s punk nightlife scene, breaking ground in academia… We – disabled people – are here. Loudly and brilliantly existing in public spaces, despite the challenge it is to get there. This is a podcast about movement, progression and change. Stories about activism, protests, and chaining wheelchairs to buses. Disability rights have come a long way in the UK, and we’ll learn just how far there is to go. Produced and presented by Katie Pennick, the podcast is recorded in situ as Katie and her guest make a journey together on public transport and navigate the barriers along the way.

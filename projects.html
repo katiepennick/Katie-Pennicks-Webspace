@@ -1,9 +1,100 @@
 ---
 layout: layout.njk
-title: Projects
+title: Work and projects
 tags: [desk]
+templateEngineOverride: njk
 ---
 
-<h1>Work and Projects</h1>
-<p>My research, projects I'm working on, and my CV.</p>
-<img src="/images/banner-underconstruction.gif" alt="under construction" class="center">
+{#
+  This page is built from two list files:
+    _data/projects.yaml     - the projects (current and past)
+    _data/noticeboard.yaml  - talks, publications, teaching etc.
+  Edit those to update the page. The bio is written directly below.
+#}
+
+<h1>Work and projects</h1>
+
+<div class="column-layout work-intro">
+  <div class="column column-right">
+    <h2>Bio</h2>
+    <p>Katie Pennick is an interdisciplinary doctoral researcher in the Active Travel Academy at the University of
+      Westminster, funded by the Motability Foundation. Her work explores the everyday mobility practices of disabled
+      people, and how these can be used as a creative starting point for imagining urban space otherwise. She is also a
+      campaigner on issues of inaccessible transport with 5 years’ experience at a disabled-led organisation fighting
+      for transport justice in the UK.</p>
+  </div>
+
+  <div class="column column-left noticeboard">
+    <h2 id="noticeboard-heading">Noticeboard</h2>
+
+    <ul class="notice-key" aria-label="Key">
+      <li>{% noticeIcon "speaking", true %}</li>
+      <li>{% noticeIcon "teaching", true %}</li>
+      <li>{% noticeIcon "publication", true %}</li>
+      <li>{% noticeIcon "other", true %}</li>
+    </ul>
+
+    {% set notices = noticeboard | newestFirst %}
+    {# tabindex lets keyboard users scroll the list #}
+    <div class="notice-scroll" tabindex="0" role="region" aria-labelledby="noticeboard-heading">
+      {% if notices.length %}
+      <ul class="notice-list">
+        {% for item in notices %}
+        <li class="notice">
+          <div class="notice-meta">
+            {% noticeIcon item.type %}
+            <span class="notice-date">{{ item.when or (item.date | pressDate(true)) }}</span>
+          </div>
+          <div class="notice-text">
+            {% if item.link %}<a href="{{ item.link }}">{{ item.text }}</a>{% else %}{{ item.text }}{% endif %}
+          </div>
+        </li>
+        {% endfor %}
+      </ul>
+      {% else %}
+      <p>Nothing pinned up just yet. Upcoming talks, publications and teaching will appear here.</p>
+      {% endif %}
+    </div>
+  </div>
+</div>
+
+{% for section in [
+  { status: "current", heading: "Current projects" },
+  { status: "past", heading: "Past projects" }
+] %}
+  {% set list = projects | where("status", section.status) %}
+  {% if list.length %}
+  <section class="project-section" aria-labelledby="projects-{{ section.status }}">
+    <h2 id="projects-{{ section.status }}">{{ section.heading }}</h2>
+
+    {% for project in list %}
+    {% set paras = project.description | paragraphs %}
+    <article class="project">
+      {% if project.image %}
+      <img class="project-image" src="{{ project.image }}" alt="{{ project.alt }}" loading="lazy">
+      {% endif %}
+
+      <div class="project-text">
+        <h3 class="project-title">{{ project.title }}</h3>
+        {% if project.years %}<p class="project-years">{{ project.years }}</p>{% endif %}
+
+        <p>{{ paras[0] }}</p>
+
+        {% if paras.length > 1 %}
+        <details class="project-more">
+          <summary>Read more</summary>
+          {% for p in paras.slice(1) %}
+          <p>{{ p }}</p>
+          {% endfor %}
+        </details>
+        {% endif %}
+
+        {% if project.link %}
+        <p><a class="pixel-button" href="{{ project.link }}">{{ project.link_text or "Find out more" }}</a></p>
+        {% endif %}
+      </div>
+    </article>
+    {% endfor %}
+  </section>
+  {% endif %}
+{% endfor %}

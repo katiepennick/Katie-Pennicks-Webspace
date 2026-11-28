@@ -1,0 +1,34 @@
+# Noticeboard (on the Work and projects page)
+# --------------------------------------------
+# Small, frequently updated things: talks, publications, teaching...
+# Copy a block, fill it in, and the page sorts it (newest first) under
+# the right heading. Order in this file doesn't matter.
+#
+#   type:  speaking, publication, teaching or other
+#   date:  "YYYY-MM-DD", "YYYY-MM" or "YYYY"
+#   text:  what it is (keep it in "double quotes")
+#   link:  optional url - delete the line if there isn't one
+#   when:  optional - shows instead of the date, e.g. "Term 1 2026" or
+#          "Forthcoming" (the date is still used for sorting)
+
+- type: speaking
+  date: "2026-11-27"
+  text: "Walking Otherwise: A Feminist Methods Exchange, organised by the Feminist Intersectional Solidarity Group (FIGS) of the Canadian Association of Geographers."
+
+- type: speaking
+  date: "2026-05-15"
+  text: "London Walking Festival Conference, organised by the Active Travel Academy and Footways."
+
+- type: teaching
+  date: "2026-11"
+  text: "Invited guest for the Architecture BSc seminar series ‘Que(e)rying the City: Identity and Spatial Justice’ (UCL Bartlett)."
+
+- type: teaching
+  date: "2026-09"
+  when: "Term 1 2026"
+  text: "PGTA for the Urban Studies MSc module ‘Critical Debates in Interdisciplinary Urban Studies’ (UCL)."
+
+- type: publication
+  date: "2026"
+  when: "Forthcoming"
+  text: "Larrington-Spencer, H. and Pennick, K. (Forthcoming). Disability and Active Travel. In: Handbook of Active Mobilities. Routledge."

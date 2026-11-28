@@ -85,27 +85,27 @@ body {
 }
 
 /* text links */
-main a:not(.img-swap):not(.object-swap):not(.object-move):not(.flag-button) {
+main a:not(.img-swap):not(.object-swap):not(.object-move):not(.pixel-button) {
   text-decoration: none;
   font-weight: bold;
 }
 
-main a:not(.img-swap):not(.object-swap):not(.object-move):not(.flag-button):link {
+main a:not(.img-swap):not(.object-swap):not(.object-move):not(.pixel-button):link {
   color: #000000;
   background-color: var(--theme-accent1);
 }
 
-main a:not(.img-swap):not(.object-swap):not(.object-move):not(.flag-button):visited {
+main a:not(.img-swap):not(.object-swap):not(.object-move):not(.pixel-button):visited {
   color: #000000;
 }
 
-main a:not(.img-swap):not(.object-swap):not(.object-move):not(.flag-button):hover,
-main a:not(.img-swap):not(.object-swap):not(.object-move):not(.flag-button):focus-visible {
+main a:not(.img-swap):not(.object-swap):not(.object-move):not(.pixel-button):hover,
+main a:not(.img-swap):not(.object-swap):not(.object-move):not(.pixel-button):focus-visible {
   color: #000;
   background-color: var(--theme-accent2);
 }
 
-main a:not(.img-swap):not(.object-swap):not(.object-move):not(.flag-button):active {
+main a:not(.img-swap):not(.object-swap):not(.object-move):not(.pixel-button):active {
   color: #000000;
   background-color: var(--theme-accent3);
 }

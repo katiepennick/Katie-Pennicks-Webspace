@@ -28,18 +28,123 @@ module.exports = function (eleventyConfig) {
 
   // Press page: "2023-09-13" -> "13 Sept", "2020-01" -> "Jan".
   // Year-only dates show nothing (the year heading covers it).
-  eleventyConfig.addFilter("pressDate", (value) => {
+  // Pass true to include the year: "13 Sept 2023", "Jan 2020", "2019".
+  eleventyConfig.addFilter("pressDate", (value, withYear = false) => {
     const s = String(value || "");
-    if (s.length < 7) return "";
+    if (s.length < 7) return withYear ? s : "";
     const hasDay = s.length >= 10;
     const d = new Date((hasDay ? s : s + "-01") + "T00:00:00Z");
     if (Number.isNaN(d.getTime())) return "";
     return d.toLocaleDateString("en-GB", {
       ...(hasDay ? { day: "numeric" } : {}),
       month: "short",
+      ...(withYear ? { year: "numeric" } : {}),
       timeZone: "UTC",
     });
   });
+
+  // Keep only list items whose `field` equals `value`, e.g. projects | where("status", "current")
+  eleventyConfig.addFilter("where", (list, field, value) =>
+    (list || []).filter((item) => item && item[field] === value)
+  );
+
+  // Sort list items newest first by their `date`
+  eleventyConfig.addFilter("newestFirst", (list) =>
+    [...(list || [])].sort((a, b) => String(b.date).localeCompare(String(a.date)))
+  );
+
+  // Noticeboard pixel icons. Each icon is drawn on a 13x10 grid:
+  // "#" = filled pixel, "." = empty. Edit the pictures to change the icons.
+  const NOTICE_ICONS = {
+    speaking: {
+      label: "Speaking",
+      art: [
+        ".###########.",
+        "#...........#",
+        "#...........#",
+        "#...#.#.#...#",
+        "#...........#",
+        "#...........#",
+        ".#..########.",
+        "..#.#........",
+        "...##........",
+        "....#........",
+      ],
+    },
+    teaching: {
+      label: "Teaching",
+      art: [
+        "#############",
+        "#...........#",
+        "#.##.#..###.#",
+        "#...........#",
+        "#.###..##...#",
+        "#...........#",
+        "#############",
+        "..#.......#..",
+        ".#.........#.",
+        "#...........#",
+      ],
+    },
+    publication: {
+      label: "Publication",
+      art: [
+        ".###.....###.",
+        "#...##.##...#",
+        "#.....#.....#",
+        "#.....#.....#",
+        "#.....#.....#",
+        "#.....#.....#",
+        "#.###.#.###.#",
+        "##...###...##",
+      ],
+    },
+    other: {
+      label: "Other",
+      art: [
+        "....#####....",
+        "...#.....#...",
+        "..#.......#..",
+        "..#..#.#..#..",
+        "..#...#...#..",
+        "...#..#..#...",
+        "....#...#....",
+        "....#####....",
+        "....#####....",
+        ".....###.....",
+      ],
+    },
+  };
+
+  function pixelSvg(art) {
+    const width = 13;
+    const height = 10;
+    const top = Math.floor((height - art.length) / 2); // centre vertically
+    let rects = "";
+    art.forEach((row, y) => {
+      // merge runs of "#" into single rectangles
+      for (const m of row.matchAll(/#+/g)) {
+        rects += `<rect x="${m.index}" y="${y + top}" width="${m[0].length}" height="1"/>`;
+      }
+    });
+    return `<svg class="pixel-icon" viewBox="0 0 ${width} ${height}" aria-hidden="true" focusable="false" shape-rendering="crispEdges" fill="currentColor">${rects}</svg>`;
+  }
+
+  // {% noticeIcon "speaking" %} -> pixel icon + hidden label for screen readers
+  // {% noticeIcon "speaking", true %} -> pixel icon + visible label (for the key)
+  eleventyConfig.addShortcode("noticeIcon", (type, showLabel = false) => {
+    const icon = NOTICE_ICONS[type] || NOTICE_ICONS.other;
+    const labelClass = showLabel ? "notice-key-label" : "visually-hidden";
+    return `${pixelSvg(icon.art)}<span class="${labelClass}">${icon.label}</span>`;
+  });
+
+  // Split a block of text into paragraphs (on blank lines)
+  eleventyConfig.addFilter("paragraphs", (text) =>
+    String(text || "")
+      .split(/\n\s*\n/)
+      .map((p) => p.trim())
+      .filter(Boolean)
+  );
 
   // Plugins
   eleventyConfig.addPlugin(sitemap, {
