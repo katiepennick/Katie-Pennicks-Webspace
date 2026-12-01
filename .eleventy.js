@@ -146,6 +146,17 @@ module.exports = function (eleventyConfig) {
   // Other pixel icons for use anywhere: {% pixelIcon "yarn" %}
   // Same 13x10 grid as the noticeboard icons.
   const PIXEL_ICONS = {
+    arrowLeft: [
+      "....#........",
+      "...##........",
+      "..###........",
+      ".############",
+      "#############",
+      ".############",
+      "..###........",
+      "...##........",
+      "....#........",
+    ],
     yarn: [
       "...####......",
       ".##....##....",

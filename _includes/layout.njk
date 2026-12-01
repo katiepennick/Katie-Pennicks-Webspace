@@ -33,6 +33,14 @@
     {% include "header.njk" %}
 
     <div class="content-box">
+      {# "back to ..." link: add e.g. `backLink: /desk/` and `backLabel: desk`
+         to a page's front matter #}
+      {% if backLink %}
+      <nav class="back-nav" aria-label="Back">
+        <a class="back-link" href="{{ backLink }}">{% pixelIcon "arrowLeft" %}back to {{ backLabel or "previous page" }}</a>
+      </nav>
+      {% endif %}
+
       <main id="main">
         {{ content | safe }}
       </main>
